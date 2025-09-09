@@ -1,0 +1,81 @@
+body{
+   margin: 0;
+   padding: 0;
+   font-family: Arial, sans-serif;
+   background: linear-gradient(to right ,  #7b5a5a, #699398,#FFD6A5);
+ 
+  
+}
+
+
+.image{
+display:inline-block;
+width:80px;
+height: 70px;
+object-fit: cover;
+border-radius: 50px;
+cursor: pointer;
+
+}
+a{
+    text-decoration: none;
+    font-size: 30px;
+
+}
+.nav-bar {
+  display: flex;
+gap: 180px;
+  align-items: center;
+  padding: 2px 2px;
+  background:linear-gradient(to right, rgb(109, 141, 167) ,rgb(126, 131, 87) , rgb(46, 122, 68));
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  color: rgb(255, 255, 255);
+  top: 0;
+  left: 0;
+  width: 100%;
+  position: fixed;
+
+  z-index: 1000;
+}
+
+
+.coffee-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+ 
+  gap: 40px;
+}
+
+.coffee-image {
+  max-width: 300px;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.coffee-text {
+  max-width: 300px;
+  font-family: 'Georgia', serif;
+  color: #3e3e3e;
+}
+
+.coffee-text h1 {
+  font-size: 48px;
+  color: #6f4e37; /* Coffee brown */
+  margin-bottom: 20px;
+}
+
+.coffee-text p {
+  font-size: 20px;
+  line-height: 1.6;
+}
+.cont1{
+  display: flex;
+
+  margin-top: 30px;
+
+}
+
+
